@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card add-card">
+        <h2>➕ Add Task</h2>
+        <p>Stay sharp. Stay productive.</p>
+
+        <div class="input-area">
+            <input type="text" id="taskTitle" placeholder="Task title...">
+        </div>
+
+        <textarea id="taskDesc" placeholder="Short description about the task..."></textarea>
+
+        <button onclick="addTask()">Add</button>
+    </div>
+
+    <div class="card pending-card">
+        <h2>⏳ Pending Task</h2>
+        <ul id="pendingTasks"></ul>
+    </div>
+
+    <div class="card completed-card">
+        <h2>✔ Completed Task</h2>
+        <ul id="completedTasks"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
